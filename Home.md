@@ -1,4 +1,4 @@
-Welcome to the SendGrid wiki!
+# Goals
 
 Week 1 goals: Research bloom filters, golang, AWS, and grafana.
 
